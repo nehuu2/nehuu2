@@ -1,5 +1,16 @@
 # 💫 About Me:
-I’m deeply interested in Data Science, Machine Learning, Deep Learning, and Natural Language Processing (NLP), with a strong focus on turning theory into real-world solutions. My learning journey has helped me build a solid understanding of both fundamental and advanced AI concepts, allowing me to develop intelligent and scalable systems.<br><br>My experience includes:<br><br>Core ML & NLP concepts – understanding the algorithms and models that power modern AI applications<br><br>Advanced AI areas – deep learning, reinforcement learning, and transformer-based models<br><br>Strong mathematical background – linear algebra, calculus, probability, and statistics for ML/NLP<br><br>Hands-on projects – applied work in domains such as healthcare, finance, and e-commerce<br><br>Industry tools & frameworks – TensorFlow, PyTorch, scikit-learn, and MLOps for deployment<br><br>Model optimization – hyperparameter tuning, model evaluation, and performance improvement<br><br>I’m enthusiastic about collaborating on AI-driven projects where I can combine theoretical knowledge with practical problem-solving to build meaningful and impactful solutions.<br>﻿<br>
+I’m deeply interested in Data Science, Machine Learning, Deep Learning, and Natural Language Processing (NLP), with a strong focus on turning theory into real-world solutions. My learning journey has helped me build a solid understanding of both fundamental and advanced AI concepts, allowing me to develop intelligent and scalable systems.
+
+My experience includes:
+
+Core ML & NLP concepts – understanding the algorithms and models that power modern AI applications
+Advanced AI areas – deep learning, reinforcement learning, and transformer-based models
+Strong mathematical background – linear algebra, calculus, probability, and statistics for ML/NLP
+Hands-on projects – applied work in domains such as healthcare, finance, and e-commerce
+Industry tools & frameworks – TensorFlow, PyTorch, scikit-learn, and MLOps for deployment
+Model optimization – hyperparameter tuning, model evaluation, and performance improvement
+
+I’m enthusiastic about collaborating on AI-driven projects where I can combine theoretical knowledge with practical problem-solving to build meaningful and impactful solutions.
 
 
 ## 🌐 Socials:
